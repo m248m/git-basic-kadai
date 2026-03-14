@@ -1,1 +1,2 @@
 hello_world.txt
+こんにちは、世界！
